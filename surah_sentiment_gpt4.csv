@@ -1,0 +1,362 @@
+surah_no,surah_name,sentiment
+1,الفاتحة,"Overall Emotional Sentiment: Positive  
+Confidence Score: 0.95
+
+Explanation: Surah Al-Fatiha is a chapter of praise and supplication, expressing gratitude, seeking guidance, and acknowledging the mercy and sovereignty of Allah. The tone is reverent and hopeful, which conveys a positive sentiment."
+2,البقرة,"The overall emotional sentiment of Surah Al-Baqarah is Neutral. This Surah contains a mix of guidance, laws, stories, and warnings, which are presented in a balanced manner. It addresses various aspects of life, faith, and morality, providing instructions and reminders to the believers. The tone is instructive and informative, aiming to guide and educate rather than evoke a strong emotional response.
+
+Confidence Score: 0.85"
+3,آل عمران,"The overall emotional sentiment of the content from Surah Al-Imran is Positive. This Surah contains themes of guidance, faith, and the promise of reward for the believers. It emphasizes the importance of patience, perseverance, and trust in God, as well as the ultimate success and mercy for those who follow the path of righteousness. While it does mention consequences for disbelief and wrongdoing, the overarching message is one of hope and divine justice.
+
+Confidence score: 0.85"
+4,النساء,"The overall emotional sentiment of Surah An-Nisa (The Women) is Neutral. This Surah contains a mix of guidance, legal rulings, and moral instructions, addressing various aspects of social justice, family law, and community ethics. It includes both warnings and promises, with a focus on justice and fairness, which contributes to a balanced and neutral tone.
+
+Confidence Score: 0.85"
+5,المائدة,"The overall emotional sentiment of the Surah content is Neutral. The Surah contains a mix of guidance, warnings, and descriptions of divine laws and consequences, which are typical of religious texts. It includes both positive elements, such as promises of forgiveness and rewards for the righteous, and negative elements, such as warnings of punishment for wrongdoing. The balance of these elements results in a neutral sentiment overall.
+
+Confidence score: 0.85"
+6,الأنعام,"The overall emotional sentiment of Surah Al-An'am is Neutral. The Surah contains a mix of themes, including the praise of Allah's creation, warnings to disbelievers, and guidance for believers. It emphasizes the oneness of Allah, the importance of following His guidance, and the consequences of disbelief. While there are elements of warning and consequence, the Surah also highlights Allah's mercy and guidance, balancing the emotional tone.
+
+Confidence score: 0.85"
+7,الأعراف,"The overall emotional sentiment of Surah Al-A'raf is Neutral. This Surah contains a mix of themes, including warnings, historical narratives, and guidance, which are typical of Quranic discourse. It addresses both positive aspects, such as the rewards for the righteous and the mercy of Allah, and negative aspects, such as the consequences for disbelievers and wrongdoers. The balance of these themes results in a neutral sentiment overall.
+
+Confidence Score: 0.85"
+8,الأنفال,"The overall emotional sentiment of Surah Al-Anfal is Neutral. The Surah discusses various themes, including guidance for believers, the importance of unity and obedience to God and His Messenger, the outcomes of battles, and the consequences of disbelief. While it contains elements of encouragement and divine support for believers, it also addresses the challenges and adversities faced by them. The Surah provides instructions and reflections on past events, emphasizing justice and divine wisdom. Therefore, the sentiment is balanced between positive encouragement for the faithful and warnings against disbelief.
+
+Confidence score: 0.85"
+9,التوبة,"The overall emotional sentiment of Surah At-Tawbah is Neutral. This Surah contains a mix of themes, including warnings, guidance, and promises of reward and punishment. It addresses issues of faith, hypocrisy, and the consequences of actions, both positive and negative. While there are elements of positive sentiment, such as promises of forgiveness and paradise for the believers, there are also elements of negative sentiment, such as warnings of punishment for disbelievers and hypocrites. The Surah serves as a comprehensive guide and reminder, which balances between admonition and encouragement.
+
+Confidence Score: 0.85"
+10,يونس,"The overall emotional sentiment of Surah Yunus is Neutral. The Surah contains a mix of messages, including warnings to disbelievers, encouragement and promises to believers, and reminders of God's power and mercy. It discusses themes of faith, guidance, and the consequences of disbelief, which are presented in a balanced manner without a predominant emotional tone.
+
+Confidence Score: 0.85"
+11,هود,"The overall emotional sentiment of Surah Hud is Neutral. This Surah contains a mix of themes, including warnings, stories of past prophets, and calls to faith and repentance. While there are elements of hope and divine mercy, there are also warnings of punishment for disbelief and wrongdoing. The balance of these themes results in a neutral sentiment.
+
+Confidence score: 0.85"
+12,يوسف,"The overall emotional sentiment of Surah Yusuf is Positive. This Surah narrates the story of Prophet Yusuf (Joseph), highlighting themes of patience, faith, forgiveness, and divine wisdom. Despite the trials and tribulations faced by Yusuf, the story concludes with reconciliation, forgiveness, and the fulfillment of divine promises, which are inherently positive themes.
+
+Confidence score: 0.9"
+13,الرعد,"The overall emotional sentiment of Surah Ar-Ra'd (الرعد) is Neutral. The Surah discusses themes of divine power, creation, guidance, and the consequences of belief and disbelief. It emphasizes the signs of God's existence and the truth of the message, while also addressing the skepticism of disbelievers. The Surah contains both warnings and reassurances, balancing the concepts of divine mercy and punishment.
+
+Confidence score: 0.85"
+14,ابراهيم,"The overall emotional sentiment of Surah Ibrahim is Neutral. The Surah contains a mix of themes, including guidance, warnings, and reminders of God's power and mercy. It discusses both the consequences for disbelievers and the rewards for believers, providing a balanced message without leaning strongly towards a purely positive or negative sentiment.
+
+Confidence score: 0.85"
+15,الحجر,"The overall emotional sentiment of Surah Al-Hijr is Neutral. This Surah contains a mix of themes, including warnings to disbelievers, the protection and guidance for believers, and the recounting of historical events and divine decrees. While there are elements of divine mercy and protection, there are also warnings of punishment and reminders of past communities' destruction. The balance of these themes results in a neutral sentiment.
+
+Confidence score: 0.85"
+16,النحل,"The overall emotional sentiment of Surah An-Nahl is Positive. This Surah emphasizes the blessings and mercy of Allah, the importance of gratitude, and the promise of reward for those who do good and believe. It also highlights the guidance provided by Allah through His signs and messages. While it does mention consequences for disbelief and wrongdoing, the overarching themes are of divine mercy, guidance, and the rewards for righteousness.
+
+Confidence score: 0.85"
+17,الإسراء,"The overall emotional sentiment of Surah Al-Isra (الإسراء) is Neutral. This Surah contains a mix of themes, including the glorification of Allah, guidance for righteous living, warnings against disbelief, and reminders of the consequences of actions. While it contains elements of both positive and negative sentiments, such as promises of reward for the believers and warnings of punishment for the disbelievers, the overall tone is balanced and instructional, aiming to guide and inform rather than evoke a strong emotional response.
+
+Confidence score: 0.85"
+18,الكهف,"The overall emotional sentiment of Surah Al-Kahf is Positive. This Surah contains themes of divine guidance, mercy, and the rewards for those who believe and do righteous deeds. It also includes narratives that emphasize faith, patience, and the ultimate justice and wisdom of God. While it does mention warnings and consequences for disbelief, the overarching message is one of hope and encouragement for believers.
+
+Confidence score: 0.85"
+19,مريم,"The overall emotional sentiment of Surah Maryam is Positive. This Surah contains narratives of divine mercy, miraculous births, and the blessings bestowed upon prophets and righteous individuals. It emphasizes themes of faith, hope, and divine support, which contribute to a positive sentiment. The Surah also addresses challenges and disbelief, but these are countered with messages of reassurance and divine promise.
+
+Confidence score: 0.85"
+20,طه,"The overall emotional sentiment of Surah Taha is Positive. This Surah contains themes of divine guidance, mercy, and the ultimate triumph of truth and righteousness. It narrates the story of Prophet Musa (Moses) and his mission, highlighting God's support and the eventual success of those who follow divine guidance. The Surah also emphasizes the importance of patience, prayer, and remembrance of God, which are uplifting and encouraging messages.
+
+Confidence Score: 0.85"
+21,الأنبياء,"The overall emotional sentiment of the Surah content is Neutral. The Surah discusses themes of accountability, the rejection of false deities, the stories of past prophets, and the ultimate justice and mercy of God. While it contains warnings and mentions of punishment, it also highlights divine justice, guidance, and mercy, balancing the emotional tone.
+
+Confidence score: 0.85"
+22,الحج,"The overall emotional sentiment of the Surah content is Neutral. The Surah contains a mix of themes, including warnings of the Day of Judgment, descriptions of the consequences for disbelievers, and promises of rewards for believers. It also emphasizes the power and knowledge of Allah, the importance of worship, and the guidance provided to humanity. While there are elements that might seem negative, such as the descriptions of punishment, these are balanced by positive aspects like the promise of paradise for the faithful. Therefore, the sentiment is balanced and neutral.
+
+Confidence score: 0.85"
+23,المؤمنون,"The overall emotional sentiment of Surah Al-Mu'minun is Positive. This Surah discusses the success of the believers, the creation of humans, the stories of past prophets, and the ultimate triumph of faith and righteousness. It emphasizes the rewards for the faithful and the mercy of Allah, while also warning against disbelief and wrongdoing. The positive aspects of faith, creation, and divine mercy outweigh the warnings and consequences for the disbelievers.
+
+Confidence score: 0.85"
+24,النور,"The overall emotional sentiment of Surah An-Nur is Neutral. The Surah contains a mix of legal injunctions, moral guidance, and spiritual teachings. It addresses serious topics such as punishment for adultery, false accusations, and social conduct, while also emphasizing God's mercy, forgiveness, and guidance. The tone is instructive and balanced, aiming to provide clear guidance for the community. 
+
+Confidence Score: 0.85"
+25,الفرقان,"The overall emotional sentiment of Surah Al-Furqan is Neutral. This Surah contains elements of warning, guidance, and descriptions of both divine mercy and punishment. It addresses the disbelief of those who reject the message, while also highlighting the attributes of God and the characteristics of the righteous. The balance of these themes results in a neutral sentiment.
+
+Confidence Score: 0.85"
+26,الشعراء,"The overall emotional sentiment of Surah Ash-Shu'ara (The Poets) is Neutral. The Surah contains narratives of various prophets and their challenges with their people, emphasizing themes of divine guidance, warnings, and the consequences of disbelief. While there are elements of divine mercy and guidance, the Surah also discusses punishment and rejection, balancing the emotional tone.
+
+Confidence score: 0.85"
+27,النمل,"The overall emotional sentiment of Surah An-Naml is Positive. This Surah contains narratives of guidance, divine wisdom, and the triumph of faith. It highlights the stories of prophets, the wisdom granted to them, and the ultimate success of believers. The Surah also emphasizes the mercy and forgiveness of Allah, as well as the importance of gratitude and submission to God's will. Despite mentioning the consequences for disbelievers, the overarching themes of guidance, divine favor, and the eventual success of the righteous convey a positive sentiment.
+
+Confidence Score: 0.85"
+28,القصص,"The overall emotional sentiment of Surah Al-Qasas (The Stories) is Positive. This Surah narrates the story of Prophet Musa (Moses) and his challenges, emphasizing themes of divine guidance, justice, and the ultimate triumph of good over evil. It highlights the mercy and wisdom of Allah, the eventual downfall of oppressors like Pharaoh, and the rewards for those who remain patient and faithful. The Surah conveys hope, reassurance, and the promise of divine support for the believers.
+
+Confidence Score: 0.85"
+29,العنكبوت,"The overall emotional sentiment of Surah Al-Ankabut is Neutral. This Surah discusses themes of faith, trials, and the consequences of disbelief, as well as the rewards for those who believe and do righteous deeds. It contains both warnings and promises, which balance each other out in terms of sentiment.
+
+Confidence score: 0.85"
+30,الروم,"The overall emotional sentiment of Surah Ar-Rum is Positive. The Surah discusses themes of divine promise, the power and mercy of Allah, and the eventual triumph of believers, which are inherently positive. It also includes reminders of the consequences for disbelief and wrongdoing, but these serve to reinforce the positive message of faith and divine justice. The confidence score for this sentiment is 0.85."
+31,لقمان,"The overall emotional sentiment of Surah Luqman is Positive. The Surah contains themes of guidance, wisdom, gratitude, and the greatness of Allah's creation, which are uplifting and encouraging. It also includes warnings and reminders about the consequences of disbelief and arrogance, but these are balanced by the positive messages of faith and righteousness.
+
+Confidence Score: 0.85"
+32,السجدة,"The overall emotional sentiment of Surah As-Sajda is Neutral. The Surah contains elements of both warning and hope, discussing themes of creation, resurrection, and the consequences of belief and disbelief. It emphasizes the truth of the message, the power of God, and the eventual judgment, which are presented in a balanced manner without a predominant emotional tone.
+
+Confidence score: 0.85"
+33,الأحزاب,"The overall emotional sentiment of Surah Al-Ahzab is Neutral. The Surah contains a mix of themes, including guidance, warnings, and promises of reward and punishment. It addresses both positive aspects, such as the rewards for the believers and the mercy of Allah, and negative aspects, such as the consequences for disbelievers and hypocrites. The balance of these themes results in a neutral sentiment overall.
+
+Confidence Score: 0.85"
+34,سبإ,"The overall emotional sentiment of the Surah content is Neutral. The Surah contains a mix of themes, including praise of Allah, descriptions of divine wisdom and knowledge, warnings to disbelievers, and the consequences of disbelief. While there are positive elements such as the promise of forgiveness and reward for believers, there are also warnings of punishment for disbelievers. The balance of these themes results in a neutral sentiment overall.
+
+Confidence score: 0.85"
+35,فاطر,"The overall emotional sentiment of Surah Faatir is Positive. The Surah emphasizes the power, wisdom, and mercy of Allah, highlighting His creation and control over the universe. It also mentions the rewards for the believers and the consequences for the disbelievers, providing a sense of hope and encouragement for those who follow the righteous path. The Surah contains elements of warning and admonition, but the overarching message is one of divine justice and mercy.
+
+Confidence score: 0.85"
+36,يس,"The overall emotional sentiment of Surah Yasin is Positive. This Surah emphasizes themes of guidance, divine wisdom, the mercy of Allah, and the promise of reward for the believers, which are inherently positive. It also contains warnings and reminders of consequences for disbelief, but these are balanced by the positive assurances for those who follow the guidance. 
+
+Confidence Score: 0.85"
+37,الصافات,"The overall emotional sentiment of Surah As-Saffat is Neutral. This Surah contains a mix of themes, including the affirmation of monotheism, the stories of various prophets, the consequences for those who deny the truth, and the rewards for the righteous. While there are elements of warning and punishment, there are also positive aspects of divine mercy and reward for the faithful. The balance of these themes results in a neutral sentiment.
+
+Confidence score: 0.85"
+38,ص,"The overall emotional sentiment of Surah Sad is Neutral. This Surah contains a mix of themes including warnings to disbelievers, stories of past prophets, and the ultimate justice of God. While there are elements of admonition and descriptions of punishment, there are also positive aspects such as the praise of prophets and the promise of reward for the righteous. The balance of these themes results in a neutral sentiment.
+
+Confidence score: 0.85"
+39,الزمر,"The overall emotional sentiment of Surah Az-Zumar is Neutral. The Surah contains a mix of themes, including the power and wisdom of Allah, the consequences of disbelief, the rewards for the righteous, and the importance of sincere worship. While there are elements of warning and consequences for wrongdoers, there are also messages of hope and reward for the believers. The balance of these themes results in a neutral sentiment.
+
+Confidence score: 0.85"
+40,غافر,"The overall emotional sentiment of Surah Ghafir is Neutral. The Surah contains a mix of themes, including warnings, reminders of God's mercy and power, and the consequences of disbelief. While there are positive elements such as forgiveness and guidance for believers, there are also warnings of punishment for disbelievers. The balance of these themes results in a neutral sentiment.
+
+Confidence Score: 0.85"
+41,فصلت,"The overall emotional sentiment of Surah Fussilat (Chapter 41) is Neutral. This Surah contains a mix of themes, including warnings to disbelievers, descriptions of divine creation, and promises of reward for the believers. While there are elements of both positive and negative sentiment, such as the promise of paradise for the righteous and warnings of punishment for the disbelievers, the Surah primarily serves as a message of guidance and reflection, which is characteristic of a neutral sentiment.
+
+Confidence score: 0.85"
+42,الشورى,"The overall emotional sentiment of Surah Ash-Shura is Positive. This Surah emphasizes themes of divine wisdom, mercy, guidance, and the ultimate justice of Allah. It reassures believers of Allah's forgiveness and support, while also warning against disbelief and injustice. The positive aspects of divine mercy, guidance, and the promise of reward for the righteous contribute to the positive sentiment.
+
+Confidence score: 0.85"
+43,الزخرف,"The overall emotional sentiment of Surah Az-Zukhruf is Neutral. The Surah contains a mix of themes, including reminders of God's creation and wisdom, warnings to those who reject the truth, and promises of reward for the believers. While there are elements of warning and consequence, they are balanced with messages of guidance and the ultimate justice and mercy of God.
+
+Confidence score: 0.85"
+44,الدخان,"The overall emotional sentiment of Surah Al-Dukhan is Neutral. The Surah contains elements of warning and descriptions of punishment, which could be perceived as negative, but it also includes messages of mercy, reward, and the ultimate success of the righteous, which are positive. These elements balance each other out, resulting in a neutral sentiment overall.
+
+Confidence score: 0.85"
+45,الجاثية,"The overall emotional sentiment of Surah Al-Jathiya is Neutral. The Surah contains elements of both warning and guidance, discussing the signs of God in creation, the consequences for those who reject faith, and the rewards for the believers. It emphasizes the justice of God and the reality of the Day of Judgment. The tone is balanced between cautionary and informative, without leaning strongly towards either positive or negative emotions.
+
+Confidence score: 0.85"
+46,الأحقاف,"The overall emotional sentiment of Surah Al-Ahqaf is Neutral. The Surah discusses themes of divine revelation, the consequences of disbelief, and the importance of following the guidance of Allah. It contains both warnings of punishment for disbelievers and promises of reward for the righteous, which balances the emotional tone.
+
+Confidence score: 0.85"
+47,محمد,"The overall emotional sentiment of Surah Muhammad is Neutral. The Surah discusses themes of belief and disbelief, the consequences of actions, and the rewards for the faithful. It contrasts the outcomes for those who follow the path of God versus those who reject it. While it contains elements of both positive outcomes for believers and negative consequences for disbelievers, the overall tone is one of instruction and warning rather than purely positive or negative.
+
+Confidence score: 0.85"
+48,الفتح,"The overall emotional sentiment of Surah Al-Fath (الفَتْح) is Positive. The Surah discusses themes of divine support, forgiveness, guidance, and the promise of victory and rewards for the believers. It also addresses the tranquility and faith instilled in the hearts of the believers, and the ultimate success and triumph over adversaries. While there are mentions of punishment for disbelievers and hypocrites, the overarching message is one of divine favor and positive outcomes for the faithful.
+
+Confidence score: 0.9"
+49,الحجرات,"The overall emotional sentiment of Surah Al-Hujurat is Positive. This Surah emphasizes themes of faith, brotherhood, respect, and the importance of good conduct among believers. It encourages positive behavior such as reconciliation, humility, and avoiding negative actions like mockery and suspicion. The Surah also highlights God's forgiveness and mercy, which contributes to the positive sentiment.
+
+Confidence score: 0.9"
+50,ق,"The overall emotional sentiment of Surah Qaf is Neutral. The Surah discusses themes of resurrection, accountability, and the power of God, with reminders of past communities that denied the truth. It contains both warnings and promises, balancing between admonition and hope. The tone is serious and contemplative, focusing on the reality of life after death and the importance of faith and righteousness.
+
+Confidence score: 0.85"
+51,الذاريات,"The overall emotional sentiment of Surah Adh-Dhariyat is Neutral. The Surah contains a mix of themes, including warnings to disbelievers, reminders of the consequences faced by past nations, and reassurance to the believers of their rewards. While there are elements of both positive and negative sentiments, such as the promise of paradise for the righteous and the punishment for wrongdoers, the overall tone is balanced and serves as a reminder and warning rather than evoking a strong emotional response in either direction.
+
+Confidence score: 0.85"
+52,الطور,"The content of Surah At-Tur (The Mount) contains both warnings of punishment for disbelievers and promises of reward for the righteous. The Surah begins with oaths and descriptions of the Day of Judgment, emphasizing the certainty of divine punishment for those who deny the truth. It then contrasts this with the rewards awaiting the righteous in paradise, highlighting the joy and blessings they will receive. The Surah also addresses the disbelief and arrogance of those who reject the message, urging patience and steadfastness in worship.
+
+Overall, the emotional sentiment of this Surah can be classified as Neutral. While it contains elements of both positive and negative sentiments, the balance between warnings and promises results in a neutral overall tone.
+
+Confidence score: 0.8"
+53,النجم,"The overall emotional sentiment of Surah An-Najm (النجم) is Neutral. This Surah contains a mix of themes, including the affirmation of the Prophet's guidance, the rejection of false deities, the reminder of God's power and creation, and the consequences of disbelief. It provides both warnings and affirmations of faith, which balances the emotional tone.
+
+Confidence score: 0.85"
+54,القمر,"The overall emotional sentiment of Surah Al-Qamar is Negative. The Surah primarily discusses themes of warning, punishment, and the consequences faced by previous nations who denied the signs and messages of God. It recounts the destruction that befell various peoples who rejected the prophets, emphasizing the severity of divine retribution. However, it also contains a positive note towards the end, mentioning the reward for the righteous. Despite this, the dominant tone is one of warning and admonition.
+
+Confidence score: 0.85"
+55,الرحمن,"The overall emotional sentiment of Surah Ar-Rahman is Positive. This Surah emphasizes the bounties and blessings of Allah, repeatedly asking which of His favors can be denied. It highlights the creation, the balance in the universe, and the rewards for the righteous, portraying a sense of gratitude and awe towards the divine. The repeated refrain ""فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ"" (So which of the favors of your Lord would you deny?) reinforces the positive sentiment by inviting reflection on the numerous blessings bestowed by Allah.
+
+Confidence Score: 0.95"
+56,الواقعة,"The content of Surah Al-Waqi'ah (Chapter 56) describes the events of the Day of Judgment, the categorization of people into different groups based on their deeds, and the rewards or punishments they will receive. It highlights the power and majesty of Allah, the reality of resurrection, and the consequences of one's actions.
+
+The emotional sentiment of this Surah can be considered as a mix of awe, warning, and hope. It presents a vivid depiction of the afterlife, which can be seen as both a warning to those who deny and a promise of reward for the righteous. Overall, the sentiment leans towards Neutral, as it balances between the positive descriptions of paradise and the negative warnings of punishment.
+
+Confidence score: 0.8"
+57,الحديد,"The overall emotional sentiment of Surah Al-Hadid (الحديد) is Positive. This Surah emphasizes the power, wisdom, and mercy of Allah, encouraging belief and righteous actions. It highlights the rewards for the faithful and the ultimate justice of God, providing hope and encouragement to believers. The Surah also contrasts the transient nature of worldly life with the eternal rewards of the hereafter, which is a positive reinforcement for those who follow the path of faith.
+
+Confidence score: 0.9"
+58,المجادلة,"The overall emotional sentiment of Surah Al-Mujadila is Neutral. The Surah addresses various issues, including disputes, the importance of following divine guidance, and the consequences of opposing God and His Messenger. It also highlights God's knowledge, forgiveness, and the rewards for the believers. The content is primarily instructional and corrective, with elements of both warning and encouragement, which balances the sentiment.
+
+Confidence score: 0.85"
+59,الحشر,"The overall emotional sentiment of Surah Al-Hashr is Neutral. This Surah contains elements of both positive and negative sentiments. It discusses themes of God's power and wisdom, the consequences for those who oppose God and His Messenger, and the virtues of the believers. It also emphasizes the importance of self-reflection and piety. The Surah ends with a description of God's attributes, which is uplifting and reverent. However, it also contains warnings and descriptions of punishment for the disbelievers, which balance the sentiment. 
+
+Confidence score: 0.85"
+60,الممتحنة,"The overall emotional sentiment of Surah Al-Mumtahanah is Neutral. The Surah addresses themes of loyalty, faith, and guidance on relationships with non-believers, emphasizing the importance of maintaining faith and righteousness. It provides instructions on how to deal with those who are not hostile and those who are, reflecting a balanced and instructive tone rather than an emotional one.
+
+Confidence score: 0.85"
+61,الصف,"The overall emotional sentiment of Surah As-Saff is Positive. This Surah emphasizes the importance of faith, truthfulness, and striving in the path of God. It highlights the rewards for believers, such as forgiveness, paradise, and divine support, which are positive aspects. Additionally, it encourages believers to be helpers of God and reassures them of victory and success. The Surah also contains admonitions against hypocrisy and falsehood, but the overarching message is one of encouragement and divine promise for those who are sincere in their faith.
+
+Confidence score: 0.85"
+62,الجمعة,"The overall emotional sentiment of Surah Al-Jumu'ah is Positive. The Surah emphasizes the greatness and wisdom of Allah, the importance of following the guidance of the Prophet, and the benefits of remembering Allah and attending the Friday prayer. It also highlights the blessings and favors of Allah and encourages believers to seek His bounty. While there are warnings and admonitions, the overarching message is one of guidance, divine wisdom, and the benefits of faith and worship.
+
+Confidence score: 0.85"
+63,المنافقون,"The overall emotional sentiment of Surah Al-Munafiqun is Negative. This Surah addresses the behavior and characteristics of hypocrites, highlighting their deceit, falsehood, and the consequences of their actions. It warns believers about the dangers of hypocrisy and the ultimate failure of those who turn away from the path of God. The tone is cautionary and critical towards the hypocrites, emphasizing their negative traits and the divine disapproval they incur.
+
+Confidence score: 0.95"
+64,التغابن,"The overall emotional sentiment of Surah At-Taghabun is Positive. The Surah emphasizes God's power, wisdom, and mercy, encouraging belief and righteous actions with the promise of forgiveness and eternal reward. It also acknowledges the trials of life but reassures believers of God's guidance and support. The Surah contains warnings for disbelievers, but the overarching message is one of hope and encouragement for those who believe and do good.
+
+Confidence score: 0.85"
+65,الطلاق,"The overall emotional sentiment of Surah At-Talaq is Neutral. The Surah provides guidance on the process of divorce, emphasizing fairness, responsibility, and the fear of God. It also highlights the consequences of disobedience and the rewards of faith and righteousness. The tone is instructional and balanced, focusing on legal and moral aspects rather than emotional ones.
+
+Confidence score: 0.85"
+66,التحريم,"The overall emotional sentiment of Surah At-Tahrim is Neutral. This Surah addresses various themes, including guidance for the Prophet, admonition for believers, and examples of both disobedience and faithfulness. It contains elements of warning and encouragement, but it does not predominantly convey a strong positive or negative sentiment.
+
+Confidence score: 0.85"
+67,الملك,"The overall emotional sentiment of Surah Al-Mulk is Neutral. The Surah discusses themes of God's sovereignty, creation, and the consequences of disbelief, which are presented in a factual and instructive manner. It emphasizes the power and knowledge of God, the purpose of life and death, and the accountability of human actions. While it contains warnings and descriptions of punishment for disbelievers, it also mentions forgiveness and reward for those who are mindful of God. The tone is balanced between warning and reassurance, typical of many Quranic passages.
+
+Confidence score: 0.85"
+68,القلم,"The overall emotional sentiment of Surah Al-Qalam is Neutral. The Surah contains a mix of themes, including reassurance to the Prophet, warnings to disbelievers, and moral lessons. While there are positive elements, such as the affirmation of the Prophet's noble character and the promise of reward for the righteous, there are also warnings and descriptions of consequences for those who deny the truth. This balance of themes results in a neutral sentiment overall.
+
+Confidence score: 0.85"
+69,الحاقة,"The overall emotional sentiment of Surah Al-Haaqqa is Neutral. The Surah discusses the Day of Judgment, the consequences faced by past nations for their disbelief, and the ultimate fate of individuals based on their deeds. It contains both warnings and descriptions of reward and punishment, which are presented in a factual and instructive manner without an overtly positive or negative emotional tone.
+
+Confidence score: 0.85"
+70,المعارج,"The overall emotional sentiment of Surah Al-Ma'arij (The Ascending Stairways) is Negative. The Surah primarily discusses themes of punishment for disbelievers, the Day of Judgment, and the consequences of human actions. It describes the severe nature of the punishment awaiting those who turn away from faith and emphasizes the inevitability of divine justice. Although there are mentions of the rewards for the righteous, the dominant tone is one of warning and admonition.
+
+Confidence score: 0.85"
+71,نوح,"The overall emotional sentiment of Surah Nuh is Neutral. The Surah recounts the story of Prophet Noah (Nuh) and his efforts to guide his people to the right path, warning them of the consequences of their disbelief. It includes elements of warning, divine mercy, and the eventual punishment for those who persist in wrongdoing. While there are positive aspects, such as the promise of forgiveness and blessings for those who repent, the Surah also contains warnings of severe consequences for persistent disbelief, which balances the sentiment.
+
+Confidence score: 0.85"
+72,الجن,"The overall emotional sentiment of Surah Al-Jinn is Neutral. The Surah discusses the listening of the Jinn to the Quran, their acknowledgment of its guidance, and their belief in it. It also addresses themes of monotheism, the rejection of falsehoods about Allah, and the consequences of belief and disbelief. While it contains elements of warning and consequence, it also highlights guidance and faith, balancing the sentiment.
+
+Confidence score: 0.85"
+73,المزمل,"The overall emotional sentiment of Surah Al-Muzzammil is Neutral. The Surah contains a mix of instructions, warnings, and reassurances. It emphasizes the importance of prayer, patience, and remembrance of God while also warning of the consequences of disbelief. The tone is balanced between guidance and caution, which is typical of many Quranic passages.
+
+Confidence score: 0.85"
+74,المدثر,"The overall emotional sentiment of Surah Al-Muddathir is Neutral. The Surah contains a mix of warnings, instructions, and descriptions of consequences for disbelievers, as well as reminders of God's guidance and mercy. While there are elements that might be perceived as negative due to the warnings and descriptions of punishment, the Surah also emphasizes the importance of faith, purification, and God's ultimate authority and forgiveness, balancing the sentiment.
+
+Confidence score: 0.85"
+75,القيامة,"The overall emotional sentiment of Surah Al-Qiyamah ( القيامة ) is Neutral. This Surah discusses themes of the Day of Judgment, accountability, and the resurrection, which are presented in a serious and contemplative manner. The content reflects on human actions and the inevitable reality of the afterlife, without expressing overtly positive or negative emotions. The tone is more about reflection and awareness rather than emotional sentiment.
+
+Confidence score: 0.85"
+76,الانسان,"The overall emotional sentiment of Surah Al-Insan is Positive. The Surah describes the creation of humans, the guidance provided to them, and the rewards for the righteous in the afterlife, such as gardens and luxurious comforts. It also mentions the consequences for those who reject faith, but the emphasis is on the positive outcomes for those who are patient and grateful. The Surah encourages gratitude, patience, and remembrance of God, which are positive themes.
+
+Confidence score: 0.85"
+77,المرسلات,"The overall emotional sentiment of Surah Al-Mursalat is Negative. The Surah primarily focuses on warnings and consequences for those who deny the truth, emphasizing the punishment and regret awaiting the disbelievers on the Day of Judgment. The repeated phrase ""وَيْلٌ يَوْمَئِذٍ لِلْمُكَذِّبِينَ"" (Woe on that Day to the deniers) underscores the negative sentiment. However, there are brief mentions of rewards for the righteous, which slightly balances the sentiment but does not outweigh the overall tone of warning and admonition.
+
+Confidence score: 0.85"
+78,النبإ,"The overall emotional sentiment of Surah An-Naba (النّبأ) is Neutral. The Surah discusses the themes of the Day of Judgment, the creation of the world, and the consequences for both the righteous and the wicked. It presents a balanced view of the rewards for the pious and the punishments for the disbelievers, without an overtly positive or negative emotional tone.
+
+Confidence score: 0.85"
+79,النازعات,"The overall emotional sentiment of Surah An-Nazi'at is Neutral. The Surah discusses themes of resurrection, the Day of Judgment, the story of Moses and Pharaoh, and the contrasting fates of the righteous and the wicked. It serves as a reminder of the power and justice of Allah, and while it contains warnings and descriptions of punishment, it also offers hope and reward for those who are righteous. The tone is more informative and cautionary rather than emotionally charged.
+
+Confidence score: 0.85"
+80,عبس,"The Surah ""Abasa"" (عبس) presents a narrative that includes both admonishment and reflection on human behavior and the consequences of one's actions. It begins with a mild rebuke and highlights the importance of guidance and remembrance. The Surah then reflects on the creation of humans, the sustenance provided by Allah, and the inevitability of the Day of Judgment. It contrasts the outcomes for the righteous and the wicked on that day.
+
+Overall, the emotional sentiment of this Surah is Neutral. It contains elements of warning and reflection, as well as descriptions of both positive and negative outcomes based on one's actions. The Surah serves as a reminder and a call to mindfulness rather than evoking a purely positive or negative emotional response.
+
+Confidence score: 0.85"
+81,التكوير,"The content of Surah At-Takwir (Surah 81) describes vivid and dramatic scenes of the Day of Judgment, including cosmic events and the questioning of the soul. It emphasizes the truthfulness and importance of the message brought by the Prophet Muhammad (peace be upon him) and the divine nature of the revelation. The Surah serves as a reminder of the ultimate accountability and the power of God.
+
+Overall Emotional Sentiment: Neutral
+
+Confidence Score: 0.85
+
+The sentiment is classified as neutral because the Surah primarily focuses on the factual description of events and the affirmation of the divine message, without expressing emotions that are distinctly positive or negative."
+82,الإنفطار,"The content of Surah Al-Infitar (الإنفطار) describes the events of the Day of Judgment, highlighting the cosmic changes and the accountability that every soul will face. It emphasizes the power and knowledge of God, the reality of the afterlife, and the distinction between the fate of the righteous and the wicked. The tone is serious and serves as a reminder of the consequences of one's actions.
+
+Overall Emotional Sentiment: Neutral
+Confidence Score: 0.85"
+83,المطففين,"The overall emotional sentiment of Surah Al-Mutaffifin is Neutral. The Surah addresses themes of justice, accountability, and the consequences of deceitful behavior, contrasting the fate of the wicked with the rewards of the righteous. While it contains warnings and descriptions of punishment for wrongdoers, it also describes the bliss and reward for the righteous, balancing the emotional tone.
+
+Confidence score: 0.85"
+84,الإنشقاق,"The overall emotional sentiment of Surah Al-Inshiqaq is Neutral. This Surah describes the events of the Day of Judgment, the fate of those who receive their record of deeds in their right hand versus those who receive it behind their back, and the consequences of belief and disbelief. While it contains elements of both positive outcomes for the believers and negative outcomes for the disbelievers, the overall tone is more about conveying the reality of the afterlife and the importance of faith and righteous deeds. Therefore, it is best classified as Neutral with a confidence score of 0.85."
+85,البروج,"The overall emotional sentiment of Surah Al-Burooj is Neutral. The Surah discusses themes of divine justice, the punishment of wrongdoers, and the reward for the believers. It highlights the power and majesty of Allah, the consequences of disbelief, and the ultimate victory of the faithful. While it contains elements of both positive and negative sentiments, such as the promise of paradise for believers and the severe punishment for disbelievers, the overall tone is balanced, focusing on the justice and omnipotence of Allah.
+
+Confidence score: 0.85"
+86,الطارق,"The overall emotional sentiment of Surah Al-Tariq is Neutral. The Surah discusses themes of creation, the power of God, and the inevitability of judgment, which are presented in a factual and instructive manner without an overt emotional tone. The content emphasizes reflection on human origin and the certainty of divine power, which is typical of many Quranic passages that aim to guide and inform rather than evoke a specific emotional response.
+
+Confidence score: 0.85"
+87,الأعلى,"Overall Sentiment: Positive
+
+Confidence Score: 0.85
+
+Explanation: The Surah Al-A'la contains themes of praise, guidance, and the promise of success for those who purify themselves and remember God. It contrasts the temporary nature of worldly life with the eternal and better nature of the hereafter. While it does mention punishment for those who reject the message, the overall tone is one of reassurance and encouragement for believers, which contributes to a positive sentiment."
+88,الغاشية,"The content of Surah Al-Ghashiyah presents a contrast between the fates of different groups on the Day of Judgment. It describes the negative consequences for those who disbelieve and the positive rewards for the believers. The Surah begins with a depiction of the distress and punishment awaiting some, followed by a description of the bliss and satisfaction for others in paradise. The overall emotional sentiment of the Surah can be classified as Neutral, as it balances between warnings of punishment and promises of reward, serving as a reminder and reflection rather than evoking a singular emotional response.
+
+Confidence score: 0.8"
+89,الفجر,"The overall emotional sentiment of Surah Al-Fajr is Neutral. The Surah contains elements of warning and reflection on the consequences of actions, as well as a hopeful conclusion for the righteous. It discusses the fate of past nations who were punished for their transgressions, the human tendency to misinterpret trials, and the ultimate return to God for those who are content and righteous. The balance of warning and hope results in a neutral sentiment.
+
+Confidence score: 0.85"
+90,البلد,"The overall emotional sentiment of Surah Al-Balad is Neutral. The Surah discusses the challenges and struggles of human life, the importance of moral choices, and the consequences of belief and disbelief. It emphasizes the value of perseverance, charity, and faith, while also warning of the consequences for those who reject these values. The tone is instructive and contemplative rather than emotionally charged.
+
+Confidence score: 0.85"
+91,الشمس,"The content of Surah Ash-Shams (The Sun) reflects on the natural order and the moral consequences of human actions. It begins with a series of oaths by various elements of creation, emphasizing the greatness and precision of the universe. It then contrasts the success of those who purify their souls with the failure of those who corrupt them. The Surah recounts the story of the people of Thamud, who rejected their prophet's warning and faced divine retribution as a result.
+
+Overall, the sentiment of this Surah can be classified as Neutral. It contains both positive elements, such as the success of those who purify themselves, and negative elements, such as the destruction of the people of Thamud. The Surah serves as a moral lesson rather than evoking a singular emotional sentiment.
+
+Confidence score: 0.8"
+92,الليل,"The overall emotional sentiment of Surah Al-Lail (الليل) is Neutral. The Surah discusses the contrasting paths of righteousness and wickedness, emphasizing the consequences of each. It highlights the rewards for those who give, are pious, and believe in goodness, and the difficulties for those who are miserly and deny the truth. The Surah serves as a reminder of the guidance provided by Allah and the ultimate outcomes in the hereafter. While it contains elements of warning and promise, the tone is balanced, focusing on moral and spiritual guidance.
+
+Confidence score: 0.85"
+93,الضحى,"The overall emotional sentiment of Surah Ad-Duha is Positive. This Surah reassures the Prophet Muhammad (peace be upon him) of Allah's continued support and blessings, highlighting past favors and promising future satisfaction. It encourages kindness towards orphans and the needy, and gratitude for Allah's blessings.
+
+Confidence score: 0.95"
+94,الشرح,"The overall emotional sentiment of Surah Al-Sharh is Positive. The Surah speaks of relief and ease following hardship, the removal of burdens, and the elevation of one's status, which conveys a message of hope and encouragement.
+
+Confidence score: 0.95"
+95,التين,"The overall emotional sentiment of Surah At-Tin is Positive. This Surah highlights the creation of humans in the best form, the reward for those who believe and do righteous deeds, and the wisdom of Allah. These elements convey a sense of hope, purpose, and divine justice.
+
+Confidence score: 0.9"
+96,العلق,"The overall emotional sentiment of Surah Al-Alaq is Neutral. The Surah begins with a positive tone, emphasizing the importance of reading and learning in the name of God, who is the most generous and who taught humans what they did not know. However, it also contains warnings and admonitions about human arrogance and the consequences of turning away from guidance. The Surah ends with a call to worship and draw closer to God. The combination of positive encouragement and stern warnings balances the sentiment to a neutral tone.
+
+Confidence score: 0.85"
+97,القدر,"Overall Emotional Sentiment: Positive  
+Confidence Score: 0.95
+
+Explanation: Surah Al-Qadr speaks about the Night of Decree, which is described as better than a thousand months. It highlights the descent of angels and the spirit by God's permission, bringing peace until the break of dawn. The themes of divine revelation, blessings, and peace contribute to a positive sentiment."
+98,البينة,"The overall emotional sentiment of Surah Al-Bayyina is a mix of both positive and negative elements. The Surah contrasts the fate of those who disbelieve and those who believe and do righteous deeds. It describes the negative outcome for disbelievers, who are destined for the fire of Hell, and the positive outcome for believers, who are promised eternal gardens and the pleasure of Allah. The positive aspects are emphasized for the believers, while the negative aspects are highlighted for the disbelievers.
+
+Overall Sentiment: Neutral
+Confidence Score: 0.7"
+99,الزلزلة,"The content of Surah Al-Zalzalah (The Earthquake) describes the Day of Judgment, when the earth will shake violently, and people will see the consequences of their deeds, whether good or bad. The imagery of the earth shaking and revealing its burdens, along with the accountability of every small deed, creates a sense of awe and seriousness about the afterlife and divine justice.
+
+Overall Emotional Sentiment: Neutral
+Confidence Score: 0.85
+
+The sentiment is classified as neutral because the Surah focuses on the factual description of events and accountability rather than expressing an emotional tone of positivity or negativity. It serves as a reminder of the importance of one's actions and the certainty of divine justice."
+100,العاديات,"The overall emotional sentiment of Surah Al-Adiyat is Neutral. The Surah describes the swift and powerful actions of horses in battle, followed by a reflection on human nature, particularly the ingratitude and intense love for wealth. It concludes with a reminder of the Day of Judgment, where all hidden matters will be revealed. The tone is more informative and reflective rather than emotionally charged.
+
+Confidence score: 0.85"
+101,القارعة,"The overall emotional sentiment of Surah Al-Qari'ah is Neutral. This Surah describes the Day of Judgment, a significant event in Islamic eschatology, with vivid imagery of chaos and the weighing of deeds. It presents both the positive outcome for those whose scales are heavy with good deeds and the negative outcome for those whose scales are light. The Surah is more informative and cautionary rather than emotionally charged in a positive or negative direction.
+
+Confidence score: 0.85"
+102,التكاثر,"The overall emotional sentiment of Surah At-Takathur is Negative. This Surah warns against the distractions of worldly competition and accumulation of wealth, reminding people of the inevitable reality of death and the consequences in the hereafter. The tone is cautionary and serves as a reminder of the seriousness of the afterlife and accountability.
+
+Confidence score: 0.9"
+103,العصر,"The overall emotional sentiment of Surah Al-Asr is Positive. The Surah acknowledges the general state of human loss but provides a hopeful exception for those who believe, do good deeds, and encourage truth and patience. This message of redemption and guidance imparts a positive sentiment.
+
+Confidence score: 0.9"
+104,الهمزة,"The content of Surah Al-Humazah carries a Negative sentiment. It speaks about the consequences and punishment for those who slander and backbite, emphasizing the futility of amassing wealth with the belief that it grants immortality. The Surah warns of a severe punishment in the afterlife, described as a consuming fire. The tone is cautionary and admonishing, focusing on the negative outcomes of certain behaviors.
+
+Confidence score: 0.95"
+105,الفيل,"The content of Surah Al-Fil describes how Allah protected the Kaaba from the army of the elephant by sending birds to pelt them with stones, leading to their defeat. The sentiment of this Surah can be interpreted as Positive because it highlights divine intervention and protection. However, it also involves the destruction of the aggressors, which might introduce a Neutral aspect. Overall, the sentiment is Positive due to the emphasis on divine protection and justice.
+
+Confidence score: 0.8"
+106,قريش,"The overall emotional sentiment of Surah Quraysh is Positive. The Surah speaks of the blessings and protection provided by Allah to the Quraysh, emphasizing gratitude and worship towards the Lord who has fed them and secured them from fear. This conveys a sense of gratitude and security.
+
+Confidence score: 0.9"
+107,الماعون,"The content of Surah Al-Ma'un (المَاعُون) highlights the negative behaviors of those who deny the Day of Judgment, mistreat orphans, neglect the feeding of the poor, and are hypocritical in their prayers. It serves as a warning against such actions and attitudes. The emotional sentiment of this Surah is Negative, as it focuses on condemnation and criticism of specific negative behaviors. 
+
+Confidence score: 0.9"
+108,الكوثر,"The overall emotional sentiment of Surah Al-Kawthar is Positive. The Surah speaks of the abundance and blessings given by Allah, instructs gratitude and worship, and assures the Prophet Muhammad (peace be upon him) of triumph over his detractors. 
+
+Confidence score: 0.95"
+109,الكافرون,"The sentiment of Surah Al-Kafirun is Neutral. This Surah is a declaration of the distinction between the beliefs of Muslims and non-believers, emphasizing mutual respect for each other's faiths without any hostility or negativity. The tone is firm but not aggressive, focusing on the separation of religious practices rather than any emotional charge.
+
+Confidence score: 0.9"
+110,النصر,"Overall Emotional Sentiment: Positive  
+Confidence Score: 0.95
+
+Explanation: The Surah speaks about the victory and support from Allah, the people entering the religion in large numbers, and the instruction to glorify and seek forgiveness from Allah. These elements convey a sense of triumph, gratitude, and divine mercy, which are positive sentiments."
+111,المسد,"The content of Surah Al-Masad (Surah 111) is primarily a condemnation of Abu Lahab, a staunch opponent of the Prophet Muhammad, and his wife. The Surah describes the punishment they will face for their actions against the Prophet and Islam. The tone is one of warning and retribution.
+
+Overall Emotional Sentiment: Negative
+Confidence Score: 0.9"
+112,الإخلاص,"Surah Al-Ikhlas is a declaration of the oneness and uniqueness of Allah. It emphasizes the concept of monotheism, stating that Allah is one, self-sufficient, and incomparable. The sentiment of this Surah is Positive, as it conveys a message of clarity, purity, and reassurance in the belief of a singular, eternal God.
+
+Confidence score: 0.95"
+113,الفلق,"The overall emotional sentiment of Surah Al-Falaq is Neutral. This Surah is a prayer for protection from various forms of evil, which is a neutral request for divine safeguarding rather than expressing a positive or negative emotion. The focus is on seeking refuge and protection, which is a common theme in religious texts.
+
+Confidence score: 0.85"
+114,الناس,"The Surah ""An-Nas"" is a prayer for protection and refuge with Allah from the evil of whispers, which can be seen as a positive action of seeking divine help and guidance. However, the content itself addresses the presence of evil whispers, which could be interpreted as a negative element. Overall, the sentiment can be considered Neutral as it is a balanced invocation for protection against negativity, without expressing a strong positive or negative emotion.
+
+Confidence score: 0.8"
