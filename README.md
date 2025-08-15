@@ -11,7 +11,7 @@ A comprehensive collection of 8 specialized tools for computational analysis of:
 - Contextual similarity mapping
 - Automated summarization
 
-## 🧠 Key Value for Your Profile
+## 🧠 Key Value for  Profile
 Demonstrates advanced skills in:
 ✔ NLP for religious text analysis  
 ✔ Multi-model AI systems (LLMs + Traditional NLP)  
